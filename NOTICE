@@ -1,0 +1,10 @@
+Third-party components
+
+The project uses CameraX and MediaPipe Tasks Vision.
+The included Gesture Recognizer model was published by Google:
+https://storage.googleapis.com/mediapipe-models/gesture_recognizer/gesture_recognizer/float16/1/gesture_recognizer.task
+SHA-256: 97952348cf6a6a4915c2ea1496b4b37ebabc50cbbf80571435643c455f2b0482
+
+Gradle Wrapper scripts and JAR come from Gradle 8.9:
+https://github.com/gradle/gradle/tree/v8.9.0
+The Gradle Wrapper is distributed under the Apache License, Version 2.0.
